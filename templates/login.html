@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Login</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #121212; color: white; text-align: center; margin-top: 100px; }
+        .login-box { border: 1px solid #333; padding: 40px; width: 300px; margin: 0 auto; background-color: #1e1e1e; border-radius: 10px; }
+        input { display: block; width: 90%; margin: 10px auto; padding: 10px; }
+        button { padding: 10px 20px; background-color: #00D2FF; border: none; font-weight: bold; cursor: pointer; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <div class="login-box">
+        <h2>Touchless PC Controller</h2>
+        <form method="POST" action="/login">
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Login / Register</button>
+        </form>
+    </div>
+
+</body>
+</html>
